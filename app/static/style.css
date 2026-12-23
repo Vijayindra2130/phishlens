@@ -69,7 +69,12 @@ h3 { font-size: 1.2rem; }
 #reasons li { display: grid; grid-template-columns: 1fr 104px; gap: 20px; align-items: center; padding: 11px 0; border-bottom: 1px solid var(--line); overflow-wrap: anywhere; }
 #reasons em { font-style: normal; font-weight: 650; text-align: right; }
 #reasons .up em { color: var(--up); } #reasons .down em { color: var(--down); }
-.advice { margin-top: 24px; font-weight: 600; max-width: 60ch; }
+.verdict .advice { margin-top: 12px; font-weight: 700; font-size: 1.15rem; }
+
+.how { padding-top: clamp(52px, 9vw, 88px); scroll-margin-top: 8px; }
+.how h2 { font-size: clamp(1.7rem, 4vw, 2.3rem); font-weight: 750; letter-spacing: -.02em; }
+.how ol { margin: 18px 0 0; padding-left: 1.4em; max-width: 60ch; }
+.how li { margin-bottom: 10px; padding-left: 6px; }
 
 .accuracy { padding: clamp(52px, 9vw, 88px) 0 40px; scroll-margin-top: 8px; }
 .accuracy h2 { font-size: clamp(1.7rem, 4vw, 2.3rem); font-weight: 750; letter-spacing: -.02em; }
