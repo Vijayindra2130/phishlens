@@ -2,6 +2,8 @@
 
 Check a link before you click it. PhishLens reads the site name letter by letter, gives it a phishing risk and shows which letters gave it away. It never opens the link.
 
+**Try it live: https://phishlens-sigma.vercel.app**
+
 ![PhishLens rating sbi-kyc-update.online as high risk, with bars over each letter](docs/screenshot.png)
 
 ## What it does
